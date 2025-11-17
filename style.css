@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  direction: rtl;
+  background: #f5f8ff;
+  color: #222;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.site-header,
+.site-footer {
+  background: #0c65d4;
+  color: white;
+  padding: 10px 20px;
+}
+
+.nav a,
+.nav .linklike {
+  color: #ffe082;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.linklike {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+h1 {
+  margin-top: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background: #0c65d4;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 8px 6px;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: #094fa6;
+}
+
+.wa-btn {
+  background: #25d366;
+}
+
+.wa-btn:hover {
+  background: #1eb659;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 6px 0;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  margin: 14px 0;
+}
+
+.hint {
+  color: #666;
+  font-size: 14px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.or-sep {
+  margin: 10px 0;
+  text-align: center;
+  color: #777;
+}
+
+/* לוח המשחק */
+.board {
+  position: relative;
+  width: 900px;
+  height: 480px;
+  background: #eef4ff;
+  border: 2px solid #0c65d4;
+  border-radius: 12px;
+  margin: 20px auto;
+  overflow: hidden;
+}
+
+/* השחקן */
+.player {
+  position: absolute;
+  width: 55px;
+  height: 55px;
+}
+
+/* מטבעות */
+.coin {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  background: radial-gradient(circle, #ffe082 0%, #ffca28 70%, #ffb300 100%);
+  border-radius: 50%;
+  animation: spin 1.2s infinite linear;
+}
+
+/* אנימציה של המטבע */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.5);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+/* מידע עליון HUD */
+.hud {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 8px 0 12px;
+  text-align: center;
+}
+
+/* כפתורי השליטה במשחק */
+.controls {
+  text-align: center;
+}
+
+/* פוקוס ללוח אם תרצה לעבוד עם מקלדת */
+.board:focus {
+  outline: 2px dashed #0c65d4;
+}

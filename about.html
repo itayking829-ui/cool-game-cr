@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <title>משחק הכוכבים | אודות</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html">בית</a>
+    <a href="game.html">משחק</a>
+    <a href="about.html">אודות</a>
+    <button id="logoutBtn" class="linklike" style="display:none" onclick="logout()">התנתקות</button>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>אודות המשחק</h1>
+  <p>המשחק נבנה לצורכי לימוד עם HTML, CSS, JavaScript, מערכים, מספרים רנדומליים, setInterval, keydown, setAttribute ו־localStorage.</p>
+
+  <section class="card">
+    <h2>שליחת הודעה למפתח</h2>
+    <p>הטקסט כולל אוטומטית את השם והשיא שלך.</p>
+
+    <button class="btn wa-btn" onclick="sendWhatsAppMessage()">שלח בווצאפ</button>
+    <button class="btn" onclick="sendEmailMessage()">שלח מייל</button>
+
+    <!-- <div class="or-sep">או</div> -->
+
+    <input id="feedbackName" placeholder="השם שלך">
+    <textarea id="feedbackText" rows="4" placeholder="מה תרצה לשפר..." required></textarea>
+    <button class="btn" onclick="sendFeedback()">שמור משוב בדפדפן</button>
+  </section>
+
+  <section class="card">
+    <h2>משובים שנשמרו בדפדפן הזה</h2>
+    <ul id="feedbackList" class="list"></ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <small>כל הזכויות שמורות דביר קבסה ©</small>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <title>משחק הכוכבים | משחק</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html">בית</a>
+    <a href="game.html">משחק</a>
+    <a href="about.html">אודות</a>
+    <button id="logoutBtn" class="linklike" style="display:none" onclick="logout()">התנתקות</button>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>איסוף מטבעות בזמן ⏳</h1>
+
+  <div class="hud">
+    <div>שחקן: <span id="playerName">־</span></div>
+    <div>ניקוד: <span id="score">0</span></div>
+    <div>שיא: <span id="bestScore">0</span></div>
+    <div>זמן: <span id="time">30</span>s</div>
+  </div>
+
+  <div id="board" class="board">
+    <!-- תמונת השחקן, עם רקע שקוף שיצרת -->
+    <img id="player" class="player" src="player-right.png" alt="שחקן">
+  </div>
+
+  <div class="controls">
+    <button id="startBtn" class="btn">התחל</button>
+    <button id="stopBtn" class="btn">עצור</button>
+    <button id="resetBtn" class="btn">איפוס</button>
+  </div>
+
+  <!-- קבצי קול שכבר יש לך בתיקיה -->
+  <audio id="coinSound" src="coin.mp3"></audio>
+  <audio id="winSound"  src="win.mp3"></audio>
+</main>
+
+<footer class="site-footer">
+  <small>כל הזכויות שמורות דביר קבסה ©</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

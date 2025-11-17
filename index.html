@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <title>משחק הכוכבים | דף הבית</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html">בית</a>
+    <a href="game.html">משחק</a>
+    <a href="about.html">אודות</a>
+    <button id="logoutBtn" class="linklike" style="display:none" onclick="logout()">התנתקות</button>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>ברוכים הבאים למשחק הכוכבים ⭐</h1>
+
+  <div id="loginBox">
+    <h2>התחברות</h2>
+
+    <form id="loginForm" onsubmit="login(event)">
+      <input id="userName" name="userName" placeholder="שם משתמש" required>
+      <input id="password" name="password" type="password" placeholder="סיסמה" required minlength="3">
+      <button class="btn" type="submit">כניסה</button>
+    </form>
+
+    <p class="hint">השם והניקוד נשמרים ב־localStorage</p>
+  </div>
+
+  <div id="welcomeBox" style="display:none">
+    <h2>שלום <span id="helloName">אורח</span></h2>
+    <p>השיא שלך: <span id="bestScoreHome">0</span></p>
+    <a class="btn" href="game.html">התחל משחק</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <small>כל הזכויות שמורות דביר קבסה ©</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
